@@ -9,6 +9,6 @@ The workflow is:
 
 3) Run **run_glm.py** to complete the simulation.  Outputs are generated as *halikonlahti/output/output.nc*.
 
-4) Run **process_glm.py** to convert the temperature and salinity outputs to a Eulerian format, and to calculate the thermocline depth.  The processed file is *halikonlahti_processed.nc*, and is designed to match the format of files downloaded from Copernicus ocean reanalysis.
+4) Run **process_glm.py** to convert the temperature and salinity outputs to a Eulerian format, and to calculate the thermocline depth.  The processed file is *halikonlahti_processed.nc*, and is designed to match the format of files downloaded from Copernicus ocean reanalysis.  These processed files can be used as forcing for pika-ERGOM (https://github.com/atwelves/pika_ergom/tree/main)
 
 5) [in progress -> scripts to compare against observations]

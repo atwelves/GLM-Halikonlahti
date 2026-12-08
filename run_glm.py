@@ -30,7 +30,7 @@ depth = 23
 num_samples = 3
 sample_depths = [1,10,22]
 sample_temps  = [2.5,2.1,2.1]
-sample_sals   = [4.0,4.0,4.0]
+sample_sals   = [3.0,3.0,3.0]
 
 # lake dimensions
 length=1e4
